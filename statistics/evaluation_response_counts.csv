@@ -1,0 +1,13 @@
+﻿response_format,model,n_responses,n_items,invalid_responses
+choice,exaone_33b,5580,558,606
+choice,gemini_flash,5580,558,40
+choice,gemini_flash_lite,5580,558,320
+choice,gpt_terra,5580,558,129
+choice,qwen_235b,5580,558,486
+choice,qwen_30b,5580,558,154
+ox,exaone_33b,3560,356,0
+ox,gemini_flash,3560,356,0
+ox,gemini_flash_lite,3560,356,0
+ox,gpt_terra,3560,356,0
+ox,qwen_235b,3560,356,0
+ox,qwen_30b,3560,356,0

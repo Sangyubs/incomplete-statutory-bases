@@ -1,0 +1,34 @@
+input:
+  raw_dir: results/expm_rob1/raw_arm1
+  questionbank: results/expm_prep/questionbank_gold_post_audit_v1.xlsx
+  ox_mapping: results/expm_prep/ox_resolved_mapping.csv
+
+output:
+  dir: results/expm_grading_rob1_arm1
+
+judge:
+  judge1_model: gemini-3.1-flash-lite
+  final_prompt: extended
+  concurrency: 10
+  max_retry: 2
+  unit_cost_usd: 0.0006
+  judge2_model: gpt-5.4-mini-2026-03-17
+  judge2_base_url: https://api.openai.com/v1
+  judge2_key_env: OPENAI_API_KEY
+
+provenance:
+  gold_version: post_audit_v1
+  matcher_version: v1
+
+expect:
+  n_models: 2
+  rows_per_model: 699
+  coverage_choice: 233
+  coverage_ox: 0
+  pilot_pairs: 1001
+
+run:
+  seed: 20260726
+  cost_cap_usd: 4.0
+  stability_sample: 300
+

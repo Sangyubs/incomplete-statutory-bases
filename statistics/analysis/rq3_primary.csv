@@ -1,0 +1,2 @@
+﻿frame,n_items,endpoint,aggregation,point_mcq,point_ox,point,ci_lo,ci_hi,p_value,ci_method,bca_lo,bca_hi,bca_triggered,n_boot,note,multiplicity,label
+paired_frame = 356 (choice↔OX),356,PRIMARY confirmatory — ΔLGA (OX − MCQ),pooled across models (model-equal-weight),0.3285112359550562,0.32813670411985013,-0.00037453183520608224,-0.019756554307116148,0.019194756554307135,0.9657034296570343,percentile,,,False,10000,,none (single primary endpoint),plan v1.1

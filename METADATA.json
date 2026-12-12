@@ -1,0 +1,57 @@
+{
+  "package": {
+    "name": "Correct Answers, Incomplete Statutory Bases — public release",
+    "version": "sac27-camera-ready",
+    "build_date": "2026-12-12",
+    "contains_author_identity": true,
+    "file_count": 211
+  },
+  "released_data": {
+    "non_video_items": 558,
+    "gold_annotations": 558,
+    "true_false_variants": 356,
+    "response_labels": 54840,
+    "choice_response_labels": 33480,
+    "true_false_response_labels": 21360,
+    "runtime_image_manifest_rows": 144,
+    "runtime_images_included": 144
+  },
+  "reproducibility_boundary": {
+    "source_snapshots": "comments removed for release; code unchanged",
+    "configuration_snapshots": "comments removed for release; values unchanged",
+    "runtime_image_binaries_included": true,
+    "raw_model_responses_included": false,
+    "normalized_cited_provision_sets_included": true,
+    "full_response_labels_included": true,
+    "full_primary_metric_recomputation_supported": true,
+    "live_api_rerun_supported": false,
+    "expert_audit_results_included": false,
+    "expert_review_instructions_included": true,
+    "author_risk_or_audit_flags_included": false
+  },
+  "annotation": {
+    "version": "post_audit_v1",
+    "canonical_field": "law_answer",
+    "statutory_reference_date": "2026-07-01",
+    "construction": "researcher-constructed against governing Korean traffic statutes; official explanations consulted where available"
+  },
+  "official_source": {
+    "provider": "Korea Road Traffic Authority (KoROAD)",
+    "public_data_portal_url": "https://www.data.go.kr/data/15054986/fileData.do",
+    "permission_label": "이용허락범위 제한 없음"
+  },
+  "paper": {
+    "title": "Correct Answers, Incomplete Statutory Bases: Measuring Answer–Grounding Dissociation in Statutory Legal QA",
+    "authors": [
+      "Sangyub Lee",
+      "Hyeoncheol Kim"
+    ],
+    "venue": "The 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)",
+    "doi": "10.1145/3863959.3873350"
+  },
+  "licenses": {
+    "code": "MIT",
+    "author_created_materials": "CC-BY-4.0",
+    "examination_items_and_images": "original KoROAD release terms"
+  }
+}

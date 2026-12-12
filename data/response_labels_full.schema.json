@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Full frozen response-label projection",
+  "type": "object",
+  "required": [
+    "item_hash",
+    "source_item_number",
+    "response_format",
+    "condition",
+    "model",
+    "run",
+    "category",
+    "ox_polarity",
+    "parsed_answer",
+    "normalized_cited_provision_set",
+    "valid",
+    "official_answer",
+    "final_gold_provision_set",
+    "n_citations",
+    "is_no_citation",
+    "basis_match_label",
+    "is_correct_itt",
+    "is_grounded_itt",
+    "lga_itt",
+    "grading_status",
+    "label_source"
+  ],
+  "properties": {
+    "item_hash": {
+      "type": "string"
+    },
+    "source_item_number": {
+      "type": "integer"
+    },
+    "response_format": {
+      "type": "string"
+    },
+    "condition": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "run": {
+      "type": "integer"
+    },
+    "category": {
+      "type": "string"
+    },
+    "ox_polarity": {
+      "type": "string"
+    },
+    "parsed_answer": {
+      "type": "string"
+    },
+    "normalized_cited_provision_set": {
+      "type": "string"
+    },
+    "valid": {
+      "type": "integer"
+    },
+    "official_answer": {
+      "type": "string"
+    },
+    "final_gold_provision_set": {
+      "type": "string"
+    },
+    "n_citations": {
+      "type": "integer"
+    },
+    "is_no_citation": {
+      "type": "integer"
+    },
+    "basis_match_label": {
+      "type": "string"
+    },
+    "is_correct_itt": {
+      "type": "integer"
+    },
+    "is_grounded_itt": {
+      "type": "integer"
+    },
+    "lga_itt": {
+      "type": "integer"
+    },
+    "grading_status": {
+      "type": "string"
+    },
+    "label_source": {
+      "type": "string"
+    }
+  }
+}

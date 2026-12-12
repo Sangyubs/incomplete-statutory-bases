@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Complete 558-item reviewer artifact",
+  "type": "object",
+  "required": [
+    "source_item_number",
+    "item_hash",
+    "cls_1",
+    "cls_2",
+    "category",
+    "modality",
+    "question",
+    "option1",
+    "option2",
+    "option3",
+    "option4",
+    "option5",
+    "options",
+    "official_answer",
+    "final_gold_provision_set",
+    "has_true_false_variant",
+    "ox_question",
+    "ox_answer",
+    "caption",
+    "runtime_image_filename",
+    "annotation_version",
+    "statutory_reference_date",
+    "annotation_construction"
+  ],
+  "properties": {
+    "source_item_number": {
+      "type": "integer"
+    },
+    "item_hash": {
+      "type": "string"
+    },
+    "cls_1": {
+      "type": "string"
+    },
+    "cls_2": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "modality": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string"
+    },
+    "option1": {
+      "type": "string"
+    },
+    "option2": {
+      "type": "string"
+    },
+    "option3": {
+      "type": "string"
+    },
+    "option4": {
+      "type": "string"
+    },
+    "option5": {
+      "type": "string"
+    },
+    "options": {
+      "type": "string"
+    },
+    "official_answer": {
+      "type": "string"
+    },
+    "final_gold_provision_set": {
+      "type": "string"
+    },
+    "has_true_false_variant": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ]
+    },
+    "ox_question": {
+      "type": "string"
+    },
+    "ox_answer": {
+      "type": "string"
+    },
+    "caption": {
+      "type": "string"
+    },
+    "runtime_image_filename": {
+      "type": "string"
+    },
+    "annotation_version": {
+      "type": "string"
+    },
+    "statutory_reference_date": {
+      "type": "string"
+    },
+    "annotation_construction": {
+      "type": "string"
+    }
+  }
+}

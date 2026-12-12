@@ -1,0 +1,13 @@
+﻿model,format,n_cells,mean_modal_agreement,median_modal_agreement,share_fully_consistent,variant
+exaone_33b,choice,558,0.9899641577060931,1.0,0.9498207885304659,primary_invalid_as_value
+exaone_33b,ox,356,0.9929775280898876,1.0,0.9662921348314607,primary_invalid_as_value
+gemini_flash,choice,558,0.9976702508960574,1.0,0.992831541218638,primary_invalid_as_value
+gemini_flash,ox,356,0.9977528089887641,1.0,0.9943820224719101,primary_invalid_as_value
+gemini_flash_lite,choice,558,1.0,1.0,1.0,primary_invalid_as_value
+gemini_flash_lite,ox,356,1.0,1.0,1.0,primary_invalid_as_value
+gpt_terra,choice,558,0.9847670250896058,1.0,0.931899641577061,primary_invalid_as_value
+gpt_terra,ox,356,0.9929775280898876,1.0,0.949438202247191,primary_invalid_as_value
+qwen_235b,choice,558,0.9186379928315412,1.0,0.6953405017921147,primary_invalid_as_value
+qwen_235b,ox,356,0.9578651685393258,1.0,0.8455056179775281,primary_invalid_as_value
+qwen_30b,choice,558,0.974910394265233,1.0,0.9229390681003584,primary_invalid_as_value
+qwen_30b,ox,356,0.976123595505618,1.0,0.9044943820224719,primary_invalid_as_value

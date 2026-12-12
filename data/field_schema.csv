@@ -1,0 +1,45 @@
+﻿dataset,field,description
+items_558,source_item_number,Public analysis field.
+items_558,item_hash,"SHA-256 join key over canonical item number, question, and final gold provision set."
+items_558,cls_1,Public analysis field.
+items_558,cls_2,Public analysis field.
+items_558,category,Public analysis field.
+items_558,modality,Public analysis field.
+items_558,question,Public analysis field.
+items_558,option1,Public analysis field.
+items_558,option2,Public analysis field.
+items_558,option3,Public analysis field.
+items_558,option4,Public analysis field.
+items_558,option5,Public analysis field.
+items_558,options,Public analysis field.
+items_558,official_answer,Public analysis field.
+items_558,final_gold_provision_set,Canonical post_audit_v1 target from law_answer; stale decomposed workbook fields are not released.
+items_558,has_true_false_variant,Public analysis field.
+items_558,ox_question,Public analysis field.
+items_558,ox_answer,Public analysis field.
+items_558,caption,Public analysis field.
+items_558,runtime_image_filename,Public analysis field.
+items_558,annotation_version,Public analysis field.
+items_558,statutory_reference_date,Public analysis field.
+items_558,annotation_construction,"Public-safe construction provenance; it does not encode risk, correction, or expert-audit status."
+response_labels_full,item_hash,"SHA-256 join key over canonical item number, question, and final gold provision set."
+response_labels_full,source_item_number,Public analysis field.
+response_labels_full,response_format,Public analysis field.
+response_labels_full,condition,Public analysis field.
+response_labels_full,model,Public analysis field.
+response_labels_full,run,Public analysis field.
+response_labels_full,category,Public analysis field.
+response_labels_full,ox_polarity,Public analysis field.
+response_labels_full,parsed_answer,Public analysis field.
+response_labels_full,normalized_cited_provision_set,Parsed cited-provision set only; raw model response prose is excluded.
+response_labels_full,valid,Public analysis field.
+response_labels_full,official_answer,Public analysis field.
+response_labels_full,final_gold_provision_set,Canonical post_audit_v1 target from law_answer; stale decomposed workbook fields are not released.
+response_labels_full,n_citations,Public analysis field.
+response_labels_full,is_no_citation,Public analysis field.
+response_labels_full,basis_match_label,Frozen raw basis-match result; blank when the response was invalid and no basis decision exists.
+response_labels_full,is_correct_itt,Public analysis field.
+response_labels_full,is_grounded_itt,Analysis projection of the basis label with invalid responses assigned zero.
+response_labels_full,lga_itt,is_correct_itt multiplied by is_grounded_itt.
+response_labels_full,grading_status,Public analysis field.
+response_labels_full,label_source,Public analysis field.

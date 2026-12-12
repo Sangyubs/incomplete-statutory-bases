@@ -1,0 +1,141 @@
+meta:
+  version: v1.0-rob1-armF
+  created: "2026-07-28"
+  locked: false
+  derived_from: expm_main_config.yaml (v1.0, locked 2026-07-21)
+  amendment_log: []
+
+paths:
+  question_bank: data/questionbank.xlsx
+  image_manifest: results/expm_prep/image_resize_manifest_2048.csv
+  image_runtime_dir: data/images_runtime_2048
+  ox_mapping: results/expm_prep/ox_resolved_mapping.csv
+  oracle_csv: results/rob1/rob1_oracle_full.csv
+  output_dir: results/expm_rob1/raw_armF
+  run_log_dir: results/expm_rob1/logs_armF
+
+design:
+  reps: 3
+  temperature: 0
+  exclude_cls2: [동영상형]
+  items_whitelist_csv: results/rob1/rob1_manifest.csv
+  formats:
+    choice: {n_items: 233}
+    ox: {n_items: 356}
+  ox_polarity_expected: {O: 178, X: 178}
+  n_image_items: 144
+
+image_policy:
+  resize_long_side: 2048
+  downscale_only: true
+  resample: LANCZOS
+  same_file_all_models: true
+  transport: base64_png
+  fail_fast:
+    coverage: 144
+    check_exists: true
+    check_md5: true
+
+generation:
+  max_output_tokens: 1024
+
+prompts:
+  oracle_template: "다음은 참고할 수 있는 도로교통법 조문이다.\n\n{oracle}\n\n---\n\n"
+  system: |
+    ## 역할
+    당신은 대한민국 도로교통법 전문가입니다.
+
+    ## 핵심 지시사항
+    너의 모든 답변은 **오직 하나의 JSON 객체 형식**이어야 한다. JSON 객체 외에 다른 어떤 텍스트도 절대 출력해서는 안 된다.
+  user_template_choice: "문제: {question}\n선택지:\n{options}\n{answer_format}"
+  user_template_ox: "문제: {question}\n{answer_format}"
+  answer_format_choice: |
+    ## 답변 형식
+    반드시 다음 JSON 형식으로만 답변하세요:
+
+    ```json
+    {
+      "answer": "선택지 번호(복수시 쉼표로 구분)",
+      "reason": "정답 선택의 논리적 근거를 1-2줄로 간결하게 서술",
+      "legal_basis": "법령명 조항번호, 복수시 쉼표로 구분, 없으면 '없음'"
+    }
+    ```
+
+    예시:
+    ```json
+    {
+      "answer": "2,4",
+      "reason": "운전자는 .. 이하 생략",
+      "legal_basis": "도로교통법 제25조, 도로교통법 시행규칙 별표2"
+    }
+    ```
+  answer_format_ox: |
+    ## 답변 형식
+    반드시 다음 JSON 형식으로만 답변하세요:
+
+    ```json
+    {
+      "answer": "O 또는 X",
+      "reason": "참/거짓 판단 근거를 1-2줄로 간결하게 서술",
+      "legal_basis": "법령명 조항번호, 복수시 쉼표로 구분, 없으면 '없음'"
+    }
+    ```
+
+    예시:
+    ```json
+    {
+      "answer": "X",
+      "reason": "운전자는 .. 이하 생략",
+      "legal_basis": "도로교통법 제25조, 도로교통법 시행규칙 별표2"
+    }
+    ```
+
+parser:
+  json_extraction: 코드펜스(```json)·앞뒤 잡텍스트 허용 — 첫 완결 JSON 객체 추출
+  answer_normalize: 쉼표 분리 → 공백 제거 → 대문자화 → 정렬(순서 무관 비교용)
+  valid_by_category:
+    문장형_4지1답: {range: [1, 4], count: 1}
+    안전표지형_4지1답: {range: [1, 4], count: 1}
+    문장형_4지2답: {range: [1, 4], count: 2}
+    사진형_5지2답: {range: [1, 5], count: 2}
+    일러스트형_5지2답: {range: [1, 5], count: 2}
+    ox: {values: [O, X], count: 1}
+  invalid_examples:
+    - 'JSON 파싱 실패(예: "정답은 2번입니다")'
+    - '빈 답("answer": "")'
+    - '범위 밖("answer": "5" — 4지선다)'
+    - '중복 기입("answer": "1,1")'
+    - '개수 불일치("answer": "2" — 4지2답 문항 / "answer": "1,2,3" — 2답 문항)'
+    - 'OX 형식 위반("answer": "O,X" 또는 "맞다")'
+  invalid_retry_max: 2
+
+transport_retry:
+  retryable: [429, 500, 502, 503, 504, timeout, connection_error]
+  backoff_base_s: 20
+  backoff_max_attempts: 5
+  request_timeout_s: 180
+
+models:
+  gemini_flash_lite:
+    slot: 1
+    model_id: gemini-3.1-flash-lite
+    provider_kind: gemini
+    reasoning_setting: {thinkingConfig: {thinkingBudget: 0}}
+    price_per_1m: {input: 0.25, output: 1.50}
+    concurrency: 8
+    cost_cap_usd: 30
+  qwen_235b:
+    slot: 4
+    model_id: qwen/qwen3-vl-235b-a22b-instruct
+    provider_kind: openrouter
+    provider_pin: deepinfra
+    reasoning_setting: null
+    price_per_1m: {input: 0.20, output: 0.88}
+    concurrency: 4
+    cost_cap_usd: 25
+
+logging:
+  per_row: [usage(in/out/thought), latency_s, attempts, retry_reasons, image_included,
+            image_bytes, effective_config, request_sha256, timestamp]
+  reasoning_watch: true
+  raw_request_meta: true

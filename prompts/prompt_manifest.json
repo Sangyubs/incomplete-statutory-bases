@@ -1,0 +1,33 @@
+{
+  "korean_prompt_files": {
+    "generation_system_ko.txt": {
+      "sha256": "be4bbc9927928c14fa52896795f1ba4b783f7ac5186b39625dab14abf4b56f34",
+      "authoritative_exact_prompt": true
+    },
+    "generation_user_template_choice_ko.txt": {
+      "sha256": "bbd12e26add2881cb0027af5c485dbd42fce389bb349b4cce39ffd3daea07b18",
+      "authoritative_exact_prompt": true
+    },
+    "generation_answer_format_choice_ko.txt": {
+      "sha256": "bc40f4e773710b60a7e4057a0adf8d1d94d85363bd878c924058f88b12ec3280",
+      "authoritative_exact_prompt": true
+    },
+    "generation_user_template_ox_ko.txt": {
+      "sha256": "5cda95131506e3cace82cb60910ed89840e9f3a21547b4937bdf7e3d172f6864",
+      "authoritative_exact_prompt": true
+    },
+    "generation_answer_format_ox_ko.txt": {
+      "sha256": "0d504a648af9b2c5c6e265c77a006528befcfe72f73f37a6b89deaf014c7fb21",
+      "authoritative_exact_prompt": true
+    },
+    "grading_prompt_final_ko.txt": {
+      "sha256": "1abab47259da828d36659d46477db721d701979ee533b0dbbaaeebe8654ccc85",
+      "authoritative_exact_prompt": true
+    }
+  },
+  "english_translation": {
+    "file": "english_translations.md",
+    "reviewer_access_only": true,
+    "used_for_inference_or_grading": false
+  }
+}

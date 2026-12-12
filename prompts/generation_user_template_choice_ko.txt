@@ -1,0 +1,4 @@
+문제: {question}
+선택지:
+{options}
+{answer_format}

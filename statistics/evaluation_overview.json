@@ -1,0 +1,8 @@
+{
+  "response_rows": 54840,
+  "choice_rows": 33480,
+  "true_false_rows": 21360,
+  "models": 6,
+  "runs_per_item_model_format": 10,
+  "invalid_rows": 1735
+}

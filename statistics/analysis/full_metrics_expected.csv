@@ -1,0 +1,33 @@
+analysis,scope,model,metric,n_items,n_responses,point,ci_low,ci_high,resampling,point_mcq,point_true_false
+RQ1_full_choice,model,exaone_33b,acc,558,5580,0.525090,0.484229,0.566492,shared item-cluster bootstrap,,
+RQ1_full_choice,model,exaone_33b,lga,558,5580,0.084409,0.062724,0.108244,shared item-cluster bootstrap,,
+RQ1_full_choice,model,exaone_33b,gap,558,5580,0.440681,0.399642,0.482079,shared item-cluster bootstrap,,
+RQ1_full_choice,model,exaone_33b,ucr,558,5580,0.839249,0.796682,0.879198,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash,acc,558,5580,0.929570,0.907706,0.949642,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash,lga,558,5580,0.754659,0.719892,0.789785,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash,gap,558,5580,0.174910,0.144624,0.206456,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash,ucr,558,5580,0.188163,0.155757,0.221986,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash_lite,acc,558,5580,0.799283,0.765233,0.831541,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash_lite,lga,558,5580,0.480287,0.439068,0.521505,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash_lite,gap,558,5580,0.318996,0.281362,0.356631,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gemini_flash_lite,ucr,558,5580,0.399103,0.353878,0.444444,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gpt_terra,acc,558,5580,0.776882,0.741935,0.809857,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gpt_terra,lga,558,5580,0.562186,0.522401,0.601976,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gpt_terra,gap,558,5580,0.214695,0.182796,0.247312,shared item-cluster bootstrap,,
+RQ1_full_choice,model,gpt_terra,ucr,558,5580,0.276355,0.236110,0.317125,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_235b,acc,558,5580,0.604480,0.567742,0.641756,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_235b,lga,558,5580,0.041935,0.027957,0.056989,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_235b,gap,558,5580,0.562545,0.525085,0.599283,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_235b,ucr,558,5580,0.930626,0.905801,0.953516,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_30b,acc,558,5580,0.587276,0.546953,0.627419,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_30b,lga,558,5580,0.036380,0.022222,0.051971,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_30b,gap,558,5580,0.550896,0.510215,0.591219,shared item-cluster bootstrap,,
+RQ1_full_choice,model,qwen_30b,ucr,558,5580,0.938053,0.911863,0.961755,shared item-cluster bootstrap,,
+RQ1_full_choice,model_equal_pooled,MODEL_EQUAL_POOLED,acc,558,33480,0.703763,0.679718,0.727211,shared item-cluster bootstrap,,
+RQ1_full_choice,model_equal_pooled,MODEL_EQUAL_POOLED,lga,558,33480,0.326643,0.308600,0.344713,shared item-cluster bootstrap,,
+RQ1_full_choice,model_equal_pooled,MODEL_EQUAL_POOLED,gap,558,33480,0.377121,0.354988,0.399462,shared item-cluster bootstrap,,
+RQ1_full_choice,model_equal_pooled,MODEL_EQUAL_POOLED,ucr,558,33480,0.535863,0.512634,0.558752,shared item-cluster bootstrap,,
+RQ3_paired,model_equal_pooled,MODEL_EQUAL_POOLED,delta_lga_true_false_minus_mcq,356,42720,-0.000375,-0.019757,0.019195,shared paired item-cluster bootstrap,0.328511,0.328137
+RQ3_paired,model_equal_pooled,MODEL_EQUAL_POOLED,delta_gap_true_false_minus_mcq,356,42720,0.051077,0.022845,0.079307,shared paired item-cluster bootstrap,0.368867,0.419944
+RQ3_paired,model_equal_pooled,MODEL_EQUAL_POOLED,delta_ucr_true_false_minus_mcq,356,42720,0.032428,0.008870,0.056820,shared paired item-cluster bootstrap,0.528934,0.561362
+RQ3_paired,model_equal_pooled,MODEL_EQUAL_POOLED,delta_accstar_true_false_minus_mcq,356,42720,-0.100343,-0.156215,-0.044317,shared polarity-stratified item-cluster bootstrap,0.596504,0.496161
